@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "ragnarok",
+  "version": "${version}",
+  "name": "Ragnarok",
+  "description": "This is an example description! Tell everyone what your mod is about!",
+  "authors": [
+    "Me!"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+  },
+  "license": "CC0-1.0",
+  "icon": "assets/ragnarok/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.sydders.ragnarok.fabric.RagnarokFabric"
+    ],
+    "client": [
+      "com.sydders.ragnarok.fabric.client.RagnarokFabricClient"
+    ],
+    "fabric-datagen": [
+      "com.sydders.ragnarok.fabric.RagnarokDataGenerator"
+    ]
+  },
+  "mixins": [
+    "ragnarok.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "architectury": ">=20.1.16",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}

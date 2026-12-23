@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "ragnarok:block/dacite",
+    "side": "ragnarok:block/dacite",
+    "top": "ragnarok:block/dacite"
+  }
+}

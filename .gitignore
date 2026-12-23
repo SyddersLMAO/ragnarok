@@ -1,0 +1,44 @@
+# Gradle
+.gradle/
+**/.gradle/
+**/build/
+
+# Minecraft development instances
+**/run/
+**/logs/
+**/crash-reports/
+
+# Generated cache files
+**/.cache/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Java
+*.class
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# JVM crash dumps
+hs_err_pid*
+
+**/src/main/generated/

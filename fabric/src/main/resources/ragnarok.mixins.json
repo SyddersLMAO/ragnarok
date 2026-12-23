@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.sydders.ragnarok.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "SkyRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ragnarok:block/dacite_slab"
+    },
+    "type=double": {
+      "model": "ragnarok:block/dacite"
+    },
+    "type=top": {
+      "model": "ragnarok:block/dacite_slab_top"
+    }
+  }
+}
