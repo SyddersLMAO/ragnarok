@@ -2,6 +2,7 @@ package com.sydders.ragnarok;
 
 import com.sydders.ragnarok.registry.ModBlocks;
 import com.sydders.ragnarok.registry.ModCreativeTabs;
+import com.sydders.ragnarok.registry.ModFeatures;
 import com.sydders.ragnarok.registry.ModItems;
 
 import java.util.logging.Logger;
@@ -16,6 +17,7 @@ public final class Ragnarok {
         ModBlocks.init();
         ModItems.init();
         ModCreativeTabs.init();
+        ModFeatures.init();
 
         LOGGER.info("Ragnarok has been initialized");
     }

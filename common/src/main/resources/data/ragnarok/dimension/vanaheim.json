@@ -2,10 +2,10 @@
   "type": "ragnarok:vanaheim",
   "generator": {
     "type": "minecraft:noise",
-    "settings": "minecraft:overworld",
+    "settings": "ragnarok:vanaheim",
     "biome_source": {
       "type": "minecraft:fixed",
-      "biome": "minecraft:plains"
+      "biome": "ragnarok:open_meadows"
     }
   }
 }

@@ -1,0 +1,33 @@
+{
+  "itemGroup.ragnarok": "Ragnarok",
+
+  "biome.ragnarok.open_meadows": "Dolydd Agored",
+
+  "item.ragnarok.dacite": "Dasit",
+  "item.ragnarok.dacite_stairs": "Grisiau Dasit",
+  "item.ragnarok.dacite_slab": "Slab Dasit",
+  "item.ragnarok.cobbled_dacite": "Dasit Coblog",
+  "item.ragnarok.cobbled_dacite_stairs": "Grisiau Dasit Coblog",
+  "item.ragnarok.cobbled_dacite_slab": "Slab Dasit Coblog",
+  "item.ragnarok.vanadrite_ore": "Mwyn Vanadrite",
+  "item.ragnarok.raw_vanadrite": "Vanadrite Amrwd",
+  "item.ragnarok.vanadrite_ingot": "Ingot Vanadrite",
+  "item.ragnarok.vanadrite_upgrade_smithing_template": "Uwchraddiad Vanadrite",
+  "item.ragnarok.vanadrite_sword": "Cleddyf Vanadrite",
+  "item.ragnarok.vanadrite_axe": "Bwyell Vanadrite",
+  "item.ragnarok.vanadrite_hoe": "Hô Vanadrite",
+  "item.ragnarok.vanadrite_pickaxe": "Caib Vanadrite",
+  "item.ragnarok.vanadrite_shovel": "Rhaw Vanadrite",
+  "item.ragnarok.vanadrite_helmet": "Helmed Vanadrite",
+  "item.ragnarok.vanadrite_chestplate": "Dwyfronneg Vanadrite",
+  "item.ragnarok.vanadrite_leggings": "Legins Vanadrite",
+  "item.ragnarok.vanadrite_boots": "Esgidiau Vanadrite",
+
+  "block.ragnarok.dacite": "Dasit",
+  "block.ragnarok.dacite_stairs": "Grisiau Dasit",
+  "block.ragnarok.dacite_slab": "Slab Dasit",
+  "block.ragnarok.cobbled_dacite": "Dasit Coblog",
+  "block.ragnarok.cobbled_dacite_stairs": "Grisiau Dasit Coblog",
+  "block.ragnarok.cobbled_dacite_slab": "Slab Dasit Coblog",
+  "block.ragnarok.vanadrite_ore": "Mwyn Vanadrite"
+}

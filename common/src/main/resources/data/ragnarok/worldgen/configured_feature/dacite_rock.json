@@ -1,0 +1,17 @@
+{
+  "type": "ragnarok:rock",
+  "config": {
+    "primary_state": {
+      "Name": "ragnarok:dacite"
+    },
+    "secondary_state": {
+      "Name": "ragnarok:cobbled_dacite"
+    },
+    "min_radius": 2,
+    "max_radius": 4,
+    "min_blobs": 2,
+    "max_blobs": 5,
+    "secondary_chance": 0.35,
+    "roughness": 0.2
+  }
+}

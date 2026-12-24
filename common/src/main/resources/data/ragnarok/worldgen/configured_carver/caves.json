@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:cave",
+  "config": {
+    "probability": 0.1,
+    "y": {
+      "type": "minecraft:uniform",
+      "min_inclusive": {
+        "absolute": -48
+      },
+      "max_inclusive": {
+        "absolute": 48
+      }
+    },
+    "yScale": 2,
+    "lava_level": {
+      "absolute": -54
+    },
+    "horizontal_radius_multiplier": 2,
+    "vertical_radius_multiplier": 2,
+    "floor_level": 0,
+    "replaceable": "#minecraft:overworld_carver_replaceables"
+  }
+}

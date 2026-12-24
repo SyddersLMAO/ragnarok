@@ -56,8 +56,6 @@ public abstract class SkyRendererMixin {
     ) {
         Minecraft minecraft = Minecraft.getInstance();
 
-        System.out.println("[Ragnarok] Custom star renderer called");
-
         if (minecraft.level == null ||
                 !minecraft.level.dimension().equals(
                         ResourceKey.create(
@@ -67,8 +65,6 @@ public abstract class SkyRendererMixin {
                 )) {
             return;
         }
-
-        System.out.println("[Ragnarok] Vanaheim star renderer active");
 
         if (this.ragnarok$starBuffer == null) {
             this.ragnarok$buildStars();

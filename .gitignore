@@ -42,3 +42,4 @@ desktop.ini
 hs_err_pid*
 
 **/src/main/generated/
+**/src/generated

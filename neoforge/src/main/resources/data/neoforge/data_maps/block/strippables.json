@@ -1,0 +1,10 @@
+{
+  "values": {
+    "ragnarok:virid_log": {
+      "stripped_block": "ragnarok:stripped_virid_log"
+    },
+    "ragnarok:virid_wood": {
+      "stripped_block": "ragnarok:stripped_virid_wood"
+    }
+  }
+}
